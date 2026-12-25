@@ -29,7 +29,7 @@ export default function SiteShell({ children }) {
     <div className="site">
       <header className="site-head">
         <div className="site-bar">
-          <Link href="/" className="site-brand">🍺 {t.brand}</Link>
+          <Link href="/" className="site-brand">🏪 {t.brand}</Link>
           <nav className="site-nav">{links('site-link')}</nav>
           <div className="site-actions">
             <button className="site-icon" onClick={() => setLang(lang === 'fr' ? 'en' : 'fr')}>{lang === 'fr' ? 'EN' : 'FR'}</button>
