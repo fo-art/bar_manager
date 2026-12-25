@@ -17,6 +17,7 @@ const ICONS = {
   log: ['M8 6h13', 'M8 12h13', 'M8 18h13', 'M3 6h.01', 'M3 12h.01', 'M3 18h.01'],
   team: ['M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2', 'M9 3a4 4 0 1 0 0 8a4 4 0 1 0 0-8z', 'M22 21v-2a4 4 0 0 0-3-3.9', 'M16 3.1a4 4 0 0 1 0 7.8'],
   account: ['M12 2a10 10 0 1 0 0 20a10 10 0 1 0 0-20z', 'M12 7a3 3 0 1 0 0 6a3 3 0 1 0 0-6z', 'M7 20.7V19a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v1.7'],
+  ads: ['M20.6 3.4 3 9.3v2.6l3.6 1.2', 'M3 9.3l13.6 4.6a2 2 0 0 1 1.4 2V20a1 1 0 0 1-1.4.9L3 16.5z', 'M7 13v5.5a2 2 0 0 0 1 1.7l2.5 1.4'],
   more: ['M5 12h.01', 'M12 12h.01', 'M19 12h.01'],
 }
 
@@ -42,6 +43,7 @@ const ITEMS = [
   { href: '/bilan', icon: 'report', fr: 'Bilan', en: 'Report', roles: MGMT },
   { href: '/journal', icon: 'log', fr: 'Journal', en: 'Log', roles: MGMT },
   { href: '/equipe', icon: 'team', fr: 'Équipe', en: 'Team', roles: ['admin'] },
+  { href: '/annonces', icon: 'ads', fr: 'Annonces', en: 'Listings', roles: MGMT },
   { href: '/compte', icon: 'account', fr: 'Mon compte', en: 'My account', roles: ALL },
 ]
 
@@ -79,7 +81,7 @@ export default function AppShell({ children }) {
   return (
     <div className="shell">
       <nav className="shell-side">
-        <div className="shell-brand">Bar Manager</div>
+        <div className="shell-brand">Kakachin Gestion</div>
         {visible.map((i) => link(i, 'shell-item'))}
       </nav>
       <main className="shell-main">{children}</main>
