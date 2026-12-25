@@ -1,6 +1,6 @@
 export const T = {
   fr: {
-    brand: 'Bar Manager',
+    brand: 'Kakachin Gestion',
     nav: {
       home: 'Accueil',
       features: 'Fonctionnalités',
@@ -10,8 +10,8 @@ export const T = {
       login: 'Se connecter',
     },
     home: {
-      title: 'Gérez votre bar sans pertes',
-      subtitle: 'Ventes, stock, caisse des serveurs et bénéfices : une application simple, pensée pour les bars et snack-bars du Cameroun.',
+      title: 'Gérez votre bar, boutique ou commerce sans pertes',
+      subtitle: 'Ventes, stock, caisse et bénéfices : une application simple, pensée pour les bars, boutiques, quincailleries et autres commerces du Cameroun.',
       cta: 'Demander un essai gratuit de 15 jours',
       points: [
         ['💰', 'Ventes rapides', 'Vos serveurs enregistrent chaque vente en quelques secondes : espèces, MTN MoMo, Orange Money ou ardoise.'],
@@ -30,7 +30,8 @@ export const T = {
         ['📋', 'Journal d’activité', 'Qui a fait quoi et quand : ventes, annulations, changements de prix, stock, connexions. Impossible à modifier.'],
         ['📊', 'Bilan et exports', 'Bénéfice net à la date de votre choix, dépenses du bar, ristournes fournisseurs, export Excel et PDF.'],
         ['👥', 'Équipe et rôles', 'Administrateur, comptable et serveurs avec des droits différents. Chaque serveur peut être limité à son bar.'],
-        ['🏪', 'Plusieurs bars', 'Gérez plusieurs établissements depuis un seul compte avec la formule adaptée.'],
+        ['🏪', 'Plusieurs bars ou boutiques', 'Gérez plusieurs établissements depuis un seul compte avec la formule adaptée.'],
+        ['🛠️', 'Adapté aux boutiques et quincailleries', 'Catégories libres, code article et vocabulaire adapté (article, vendeur, boutique) pour les commerces qui ne vendent pas de boissons.'],
         ['📱', 'Pensé pour le téléphone', 'Français et anglais, thème clair ou sombre, utilisable sur un simple smartphone.'],
       ],
     },
@@ -42,10 +43,10 @@ export const T = {
       cta: 'Choisir cette formule',
       msg: 'Bonjour, je suis intéressé(e) par la',
       list: [
-        ['Formule 1', ['1 bar', '2 serveurs au maximum', 'Ventes, stock, caisse et bilan']],
-        ['Formule 2', ['1 bar', '5 serveurs au maximum', 'Ventes, stock, caisse et bilan']],
-        ['Formule 3', ['1 bar', 'Serveurs en nombre illimité', '1 comptable ou secrétaire', 'Ventes, stock, caisse et bilan']],
-        ['Formule 4', ['Plusieurs bars', 'Serveurs et comptables en nombre illimité', 'Chaque serveur affecté à son bar', 'Bilan par bar ou consolidé']],
+        ['Formule 1', ['1 bar ou boutique', '2 vendeurs au maximum', 'Ventes, stock, caisse et bilan']],
+        ['Formule 2', ['1 bar ou boutique', '5 vendeurs au maximum', 'Ventes, stock, caisse et bilan']],
+        ['Formule 3', ['1 bar ou boutique', 'Vendeurs en nombre illimité', '1 comptable ou secrétaire', 'Ventes, stock, caisse et bilan']],
+        ['Formule 4', ['Plusieurs bars ou boutiques', 'Vendeurs et comptables en nombre illimité', 'Chaque vendeur affecté à son bar ou sa boutique', 'Bilan par établissement ou consolidé']],
       ],
     },
     contact: {
@@ -59,7 +60,7 @@ export const T = {
       updated: 'Dernière mise à jour : novembre 2026',
       contactLine: 'Pour toute question sur vos données, contactez-nous :',
       sections: [
-        ['Données collectées', 'Bar Manager enregistre les informations nécessaires à la gestion de votre établissement : informations du compte (nom, identifiant de connexion), boissons et prix, mouvements de stock, ventes, caisse, dépenses et journal d’activité de vos employés.'],
+        ['Données collectées', 'Kakachin Gestion enregistre les informations nécessaires à la gestion de votre établissement : informations du compte (nom, identifiant de connexion), boissons et prix, mouvements de stock, ventes, caisse, dépenses et journal d’activité de vos employés.'],
         ['Utilisation', 'Ces données servent uniquement à faire fonctionner l’application pour votre établissement. Elles ne sont ni vendues ni utilisées à des fins publicitaires.'],
         ['Accès', 'Chaque établissement n’accède qu’à ses propres données. Au sein d’un établissement, les droits dépendent du rôle : par exemple, les serveurs ne voient ni les prix d’achat ni les bilans.'],
         ['Hébergement et sécurité', 'Les données sont hébergées chez des prestataires techniques spécialisés (base de données et hébergement du site). Les échanges sont chiffrés, les mots de passe ne sont pas conservés en clair et un compte est bloqué temporairement après plusieurs tentatives de connexion échouées.'],
@@ -69,7 +70,7 @@ export const T = {
     },
   },
   en: {
-    brand: 'Bar Manager',
+    brand: 'Kakachin Gestion',
     nav: {
       home: 'Home',
       features: 'Features',
@@ -79,8 +80,8 @@ export const T = {
       login: 'Log in',
     },
     home: {
-      title: 'Run your bar without losses',
-      subtitle: 'Sales, stock, server cash registers and profit: a simple app built for bars and snack bars in Cameroon.',
+      title: 'Run your bar, shop or business without losses',
+      subtitle: 'Sales, stock, cash register and profit: a simple app built for bars, shops, hardware stores and other small businesses in Cameroon.',
       cta: 'Request a free 15-day trial',
       points: [
         ['💰', 'Fast sales', 'Your servers record each sale in seconds: cash, MTN MoMo, Orange Money or tab.'],
@@ -99,7 +100,8 @@ export const T = {
         ['📋', 'Activity log', 'Who did what and when: sales, voids, price changes, stock, logins. Cannot be edited.'],
         ['📊', 'Reports and exports', 'Net profit on the date of your choice, bar expenses, supplier rebates, Excel and PDF export.'],
         ['👥', 'Team and roles', 'Administrator, accountant and servers with different rights. Each server can be limited to their bar.'],
-        ['🏪', 'Several bars', 'Manage several venues from a single account with the right plan.'],
+        ['🏪', 'Several bars or shops', 'Manage several venues from a single account with the right plan.'],
+        ['🛠️', 'Built for shops and hardware stores too', 'Free-text categories, item codes and adapted wording (item, seller, shop) for businesses that do not sell drinks.'],
         ['📱', 'Built for phones', 'French and English, light or dark theme, works on a simple smartphone.'],
       ],
     },
@@ -111,10 +113,10 @@ export const T = {
       cta: 'Choose this plan',
       msg: 'Hello, I am interested in',
       list: [
-        ['Plan 1', ['1 bar', 'Up to 2 servers', 'Sales, stock, cash and reports']],
-        ['Plan 2', ['1 bar', 'Up to 5 servers', 'Sales, stock, cash and reports']],
-        ['Plan 3', ['1 bar', 'Unlimited servers', '1 accountant or secretary', 'Sales, stock, cash and reports']],
-        ['Plan 4', ['Several bars', 'Unlimited servers and accountants', 'Each server assigned to their bar', 'Report per bar or consolidated']],
+        ['Plan 1', ['1 bar or shop', 'Up to 2 sellers', 'Sales, stock, cash and reports']],
+        ['Plan 2', ['1 bar or shop', 'Up to 5 sellers', 'Sales, stock, cash and reports']],
+        ['Plan 3', ['1 bar or shop', 'Unlimited sellers', '1 accountant or secretary', 'Sales, stock, cash and reports']],
+        ['Plan 4', ['Several bars or shops', 'Unlimited sellers and accountants', 'Each seller assigned to their venue', 'Report per venue or consolidated']],
       ],
     },
     contact: {
@@ -128,7 +130,7 @@ export const T = {
       updated: 'Last updated: November 2026',
       contactLine: 'For any question about your data, contact us:',
       sections: [
-        ['Data collected', 'Bar Manager stores the information needed to manage your venue: account information (name, login), drinks and prices, stock movements, sales, cash, expenses and your employees’ activity log.'],
+        ['Data collected', 'Kakachin Gestion stores the information needed to manage your venue: account information (name, login), drinks and prices, stock movements, sales, cash, expenses and your employees’ activity log.'],
         ['Use', 'This data is only used to run the application for your venue. It is neither sold nor used for advertising.'],
         ['Access', 'Each venue can only access its own data. Within a venue, rights depend on the role: for example, servers cannot see purchase prices or reports.'],
         ['Hosting and security', 'Data is hosted by specialized technical providers (database and website hosting). Exchanges are encrypted, passwords are not stored in clear text and an account is temporarily locked after several failed login attempts.'],
